@@ -1,4 +1,4 @@
-### Modelagem do Banco de Dados
+### MODELAGEM DO BANCO DE DADOS
 
 ## O modelo de banco de dados será apresentado em aula.
 
