@@ -26,13 +26,13 @@ Para os dados de usuários foi criado um populate, neste populate é criado dois
 * ./run db:populate
 
 ***
-#Dados de Login Admin
+# Dados de Login Admin
 ***
 Email: teste@email
 ***
 Senha: 12345
 ***
-#Dados de login Usuário comum:
+# Dados de login Usuário comum:
 ***
 Email: user1@email
 ***
