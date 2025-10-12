@@ -8,4 +8,4 @@
 ---
 ### [MODELO DE BANCO DE DADOS](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/MODELAGEM-DO-BANCO-DE-DADOS)
 ---
-### [MODELO DE BANCO DE DADOS](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/MODELAGEM-DO-BANCO-DE-DADOS)
+### [AUTENTICAÇÃO-E-ÁREA-RESTRITA](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/AUTENTICAÇÃO-E-ÁREA-RESTRITA)
