@@ -16,7 +16,7 @@
 ## Dados dos usuários
 
 
-Os dados de usuários são gerados automaticamente por meio dos arquivos populate. Nesse processo, são criados usuários de exemplo para o sistema.
+Os dados de usuários são gerados automaticamente por meio do populate. Nesse processo, são criados usuários de exemplo para o sistema.
 Para popular o banco de dados execute os seguintes comandos:
 
 > ./run db:reset  
