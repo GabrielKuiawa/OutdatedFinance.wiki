@@ -1,9 +1,9 @@
-## # Vídeo
-## Explicativo
+## Vídeo
+### Explicativo
 
 
 ## Informações da entrega
-## Sobre
+### Sobre
 
 * Criação de despesas
 * Listagem das despesas
@@ -15,15 +15,15 @@
 
 ## Testes
 
-## PHPUnit
+### PHPUnit
 
 > ./run test  
 
-## PHPCS
+### PHPCS
 
 > ./run phpcs  
 
-## PHPSTAN
+### PHPSTAN
 
 > ./run phpstan  
 
