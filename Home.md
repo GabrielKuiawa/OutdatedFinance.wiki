@@ -11,4 +11,4 @@
 ### - [ DIAGRAMA DE ATIVIDADES](https://github.com/GabrielKuiawa/Outdated/wiki/DIAGRAMA-DE-ATIVIDADES)
 ### - [ MODELO DE BANCO DE DADOS](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/MODELAGEM-DO-BANCO-DE-DADOS)
 ### - [ AUTENTICAÇÃO](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/AUTENTICAÇÃO-E-ÁREA-RESTRITA)
-### - [ CRUD Expenses](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/CRUD-Expenses)
+### - [ CRUD EXPENSES](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/CRUD-Expenses)
