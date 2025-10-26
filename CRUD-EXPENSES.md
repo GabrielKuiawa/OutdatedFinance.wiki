@@ -17,13 +17,13 @@
 
 ## PHPUnit
 
-./run test  
+> ./run test  
 
 ## PHPCS
 
-./run phpcs  
+> ./run phpcs  
 
 ## PHPSTAN
 
-./run phpstan  
+> ./run phpstan  
 
