@@ -13,6 +13,14 @@
 
 ## PRs da Entrega
 
+## Dados dos usuários
+
+Para os dados de usuários e de foram criados populates, neste populate é criado usuários c. Para popular o banco de dados execute os seguintes comandos:
+
+> ./run db:reset  
+
+> ./run db:populate
+
 ## Testes
 
 ### PHPUnit
