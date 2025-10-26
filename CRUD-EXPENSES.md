@@ -12,3 +12,18 @@
 * Exclusão de despesas
 
 # PRs da Entrega
+
+# Testes
+
+## PHPUnit
+
+./run test  
+
+## PHPCS
+
+./run phpcs  
+
+## PHPSTAN
+
+./run phpstan  
+
