@@ -10,4 +10,4 @@
 ---
 ### [AUTENTICAÇÃO](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/AUTENTICAÇÃO-E-ÁREA-RESTRITA)
 ---
-### [CRUD Expenses](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/CRUD-Expenses)
+### [CRUD EXPENSES](https://github.com/GabrielKuiawa/OutdatedFinance/wiki/CRUD-Expenses)
