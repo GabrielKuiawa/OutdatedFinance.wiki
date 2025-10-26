@@ -15,7 +15,9 @@
 
 ## Dados dos usuários
 
-Para os dados de usuários e de foram criados populates, neste populate é criado usuários c. Para popular o banco de dados execute os seguintes comandos:
+
+Os dados de usuários são gerados automaticamente por meio dos arquivos populate. Nesse processo, são criados usuários de exemplo para o sistema.
+Para popular o banco de dados execute os seguintes comandos:
 
 > ./run db:reset  
 
