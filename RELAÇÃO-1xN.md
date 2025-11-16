@@ -6,6 +6,8 @@
 ***
 ## Informações da entrega
 
+### Implementado o Gerenciamento de Recursos (Anexos) para Despesas. Permite ao usuário fazer upload, visualizar, e excluir arquivos (como comprovantes) associados a uma despesa específica, garantindo rastreabilidade e suporte para auditoria.
+
 ***
 ## PRs da Entrega
 ***
