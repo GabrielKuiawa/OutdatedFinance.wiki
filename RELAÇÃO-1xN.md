@@ -1,6 +1,5 @@
 ## Vídeo Explicativo
 
-***
 
 
 ***
